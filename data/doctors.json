@@ -1,0 +1,65 @@
+{
+    "Dr. Arfa": {
+        "appointments": [
+            {
+                "patient_id": "1",
+                "patient_name": "Sajjad Ahmad",
+                "date": "2027-08-06",
+                "time": "12:00"
+            },
+            {
+                "patient_id": "1",
+                "patient_name": "Sajjad Ahmad",
+                "date": "2026-08-10",
+                "time": "12:00"
+            },
+            {
+                "patient_id": "2",
+                "patient_name": "Appointment",
+                "date": "2026-08-10",
+                "time": "04:00"
+            },
+            {
+                "patient_id": "2",
+                "patient_name": "Appointment",
+                "date": "2026-08-26",
+                "time": "12:00"
+            },
+            {
+                "patient_id": "3",
+                "patient_name": "suji",
+                "date": "2026-08-26",
+                "time": "21:00"
+            },
+            {
+                "patient_id": "2",
+                "patient_name": "Appointment",
+                "date": "30 Aug",
+                "time": "12:00"
+            }
+        ]
+    },
+    "Dr. Aima": {
+        "appointments": [
+            {
+                "patient_id": "2",
+                "patient_name": "Appointment",
+                "date": "2026-08-10",
+                "time": "12:00"
+            }
+        ]
+    },
+    "Dr. Fahham": {
+        "appointments": [
+            {
+                "patient_id": "1",
+                "patient_name": "Sajjad Ahmad",
+                "date": "2026-08-10",
+                "time": "08:00"
+            }
+        ]
+    },
+    "Dr. Arya": {
+        "appointments": []
+    }
+}

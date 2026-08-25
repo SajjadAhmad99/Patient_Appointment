@@ -1,0 +1,31 @@
+{
+    "patient_name": "Sajjad Ahmad",
+    "user_message": "monday",
+    "intent": "appointment",
+    "current_agent": "appointment",
+    "current_step": "time",
+    "doctor": "Dr. Arfa",
+    "date": "2026-08-10",
+    "time": null,
+    "appointment_confirmed": false,
+    "appointment_id": "APT-5",
+    "checkup_type": null,
+    "checkup_details": null,
+    "cancellation_confirmed": false,
+    "cancellation_appointment_id": null,
+    "response": "What time would you prefer?",
+    "conversation_history": [
+        {
+            "user": "Appointment",
+            "assistant": "Sure. Which doctor would you like to see?\n> Dr. Arfa - Cardiologist\n> Dr. Aima - Dermatologist\n> Dr. Fahham - General Physician\n> Dr. Arya - Gynecologist\n"
+        },
+        {
+            "user": "Dr. Arfa",
+            "assistant": "Dr. Arfa is available. You day or date you prefer "
+        },
+        {
+            "user": "monday",
+            "assistant": "What time would you prefer?"
+        }
+    ]
+}
